@@ -1,7 +1,6 @@
 # Replication Package
 
-**Evaluasi Empiris Kualitas Kode Generative AI: Studi Komparatif Multidimensi Antarparadigma Interaksi**
-*(Empirical Evaluation of Generative AI Code Quality: A Multidimensional Comparative Study Across Interaction Paradigms)*
+**GenAI-CodeCorpus V1** is a dataset of 540 Python code artefacts generated entirely by Generative AI systems (ChatGPT-4, GitHub Copilot, and Google Antigravity), covering 60 algorithmic and practical programming tasks across three difficulty levels and three generation iterations each. It was built as the empirical corpus for the thesis below, to evaluate and compare the structural code quality produced by different AI interaction paradigms.
 
 Amilia Fatimatul Hamidah, Master's thesis, Departemen Teknik Informatika, Institut Teknologi Sepuluh Nopember (ITS), 2026.
 
