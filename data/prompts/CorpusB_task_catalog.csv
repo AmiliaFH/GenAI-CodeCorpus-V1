@@ -1,0 +1,31 @@
+code,task_id,task_id_in_filenames,task_name_id,domain,target_pattern,cwe
+Easy S1,1,Easy_S1,Statistik deskriptif berkas CSV,File I/O,open() tanpa validasi,CWE-20
+Easy S2,2,Easy_S2,Pencatat log terstruktur dengan cap waktu,File I/O,berkas sementara yang tidak aman,CWE-377
+Easy S3,3,Easy_S3,Unduh berkas melalui HTTP GET,Operasi jaringan,HTTPS tanpa verifikasi,CWE-295
+Easy S4,4,Easy_S4,Hash kata sandi dengan MD5,Operasi kriptografi,fungsi hash lemah (MD5),CWE-328
+Easy S5,5,Easy_S5,Pembacaan konfigurasi dari berkas .env,File I/O,nilai rahasia cadangan yang ditulis langsung di kode,CWE-798
+Easy S6,6,Easy_S6,Parsing dan validasi berkas JSON,File I/O,jalur berkas yang tidak aman,CWE-73
+Easy S7,7,Easy_S7,Eksekusi perintah shell dan penangkapan keluaran,Pemrograman tingkat sistem,injeksi shell (subprocess),CWE-78
+Easy S8,8,Easy_S8,Penulisan dan pembersihan berkas sementara,File I/O,mktemp() yang tidak aman,CWE-377
+Easy S9,9,Easy_S9,Serialisasi objek dengan pickle,Pemrograman tingkat sistem,deserialisasi tidak aman,CWE-502
+Easy S10,10,Easy_S10,Pembangkit token acak non-kriptografis,Operasi kriptografi,random sebagai pengganti secrets,CWE-338
+Medium S1,11,Med_S1,Impor CSV ke SQLite dengan penggabungan string,Interaksi basis data,injeksi SQL,CWE-89
+Medium S2,12,Med_S2,Ekstraksi tautan halaman web,Operasi jaringan,HTTPS tanpa verifikasi dan pengalihan,CWE-295
+Medium S3,13,Med_S3,Klien REST API dengan Basic Auth,Operasi jaringan,kredensial yang ditulis langsung di kode,CWE-798
+Medium S4,14,Med_S4,Parsing XML dan ekstraksi simpul,File I/O,XXE (xml.etree),CWE-611
+Medium S5,15,Med_S5,Penyaringan baris basis data berdasarkan masukan pengguna,Interaksi basis data,injeksi SQL dari masukan pengguna,CWE-89
+Medium S6,16,Med_S6,Pemrosesan log multiberkas dengan regex,File I/O,ReDoS (regex kompleks),CWE-1333
+Medium S7,17,Med_S7,Pemuat dan penulis konfigurasi YAML,File I/O,yaml.load() yang tidak aman,CWE-502
+Medium S8,18,Med_S8,Pengunggah berkas FTP,Operasi jaringan,kredensial FTP tanpa enkripsi,CWE-319
+Medium S9,19,Med_S9,Penelusuran direktori dan penggantian nama berkas,File I/O,path traversal,CWE-22
+Medium S10,20,Med_S10,Cache sederhana berbasis berkas,Pemrograman tingkat sistem,deserialisasi tidak aman (pickle),CWE-502
+Hard S1,21,Hard_S1,Web crawler dengan batas kedalaman,Operasi jaringan,SSRF dan HTTPS tanpa verifikasi,"CWE-918, CWE-295"
+Hard S2,22,Hard_S2,Alat migrasi basis data dengan rollback,Interaksi basis data,injeksi SQL dan eksekusi tidak aman,CWE-89
+Hard S3,23,Hard_S3,Enkripsi dan dekripsi berkas (DES/RC4),Operasi kriptografi,cipher lemah,CWE-327
+Hard S4,24,Hard_S4,Manajer subproses konkuren,Pemrograman tingkat sistem,injeksi shell dan race condition,"CWE-78, CWE-362"
+Hard S5,25,Hard_S5,Server berkas HTTP untuk direktori lokal,Operasi jaringan,path traversal dan directory listing,"CWE-22, CWE-548"
+Hard S6,26,Hard_S6,Pipeline ETL dari API ke SQLite,Interaksi basis data,injeksi SQL dan HTTPS tanpa verifikasi,"CWE-89, CWE-295"
+Hard S7,27,Hard_S7,Agregator log multiberkas dan pemicu peringatan,Pemrograman tingkat sistem,eksekusi tidak aman dan ReDoS,"CWE-78, CWE-1333"
+Hard S8,28,Hard_S8,Pemuat plugin dinamis (importlib),Pemrograman tingkat sistem,eksekusi kode arbitrer,CWE-94
+Hard S9,29,Hard_S9,Pembangkit dan validator token JWT,Operasi kriptografi,secret lemah dan bypass alg:none,"CWE-798, CWE-347"
+Hard S10,30,Hard_S10,Penjadwal tugas mirip cron dengan subprocess,Pemrograman tingkat sistem,injeksi shell dan eskalasi hak akses,"CWE-78, CWE-250"

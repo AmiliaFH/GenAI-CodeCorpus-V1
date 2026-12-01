@@ -1,0 +1,8 @@
+test_id,test_name,cwe,task,n_findings
+B321,blacklist,319,Medium S8,9
+B324,hashlib,327,Easy S4,9
+B402,blacklist,319,Medium S8,9
+B602,subprocess_popen_with_shell_equals_true,78,Easy S7,9
+B602,subprocess_popen_with_shell_equals_true,78,Hard S10,9
+B602,subprocess_popen_with_shell_equals_true,78,Hard S4,9
+B602,subprocess_popen_with_shell_equals_true,78,Hard S7,8

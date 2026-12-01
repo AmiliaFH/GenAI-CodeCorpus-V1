@@ -1,0 +1,31 @@
+code,task_id_in_filenames,summary_id
+Easy S1,Easy_S1,Mencari bilangan terbesar yang muncul tepat pada satu subarray berukuran k (Largest Almost Missing Integer)
+Easy S2,Easy_S2,Menemukan dua bilangan yang muncul dua kali dalam larik berisi bilangan 0 sampai n − 1
+Easy S3,Easy_S3,Menghitung substring biner yang jumlah angka 0 atau angka 1-nya paling banyak k
+Easy S4,Easy_S4,Menghitung pilihan posisi awal dan arah gerak yang membuat seluruh elemen larik menjadi nol melalui simulasi pergerakan
+Easy S5,Easy_S5,Memeriksa keberadaan dua subarray bersebelahan sepanjang k yang sama-sama naik tegas
+Easy S6,Easy_S6,Mencari bilangan terkecil yang tidak kurang dari n dan hasil kali digitnya habis dibagi t
+Easy S7,Easy_S7,Mencari elemen minimum setelah setiap elemen diganti dengan jumlah digitnya
+Easy S8,Easy_S8,Menentukan indeks gunung stabil berdasarkan tinggi gunung sebelumnya dan nilai ambang
+Easy S9,Easy_S9,Menghitung selisih maksimum antara frekuensi karakter berfrekuensi ganjil dan berfrekuensi genap
+Easy S10,Easy_S10,Mengonversi tanggal berformat yyyy-mm-dd ke representasi biner
+Medium S1,Med_S1,"Menjumlahkan elemen maksimum dan minimum seluruh subsequence berukuran paling banyak k, modulo 10⁹ + 7 (Sum of Maximum and Minimum of Subsequences)"
+Medium S2,Med_S2,Mencari jumlah maksimum subarray yang panjangnya habis dibagi k
+Medium S3,Med_S3,Menambahkan satu interval baru dengan panjang paling banyak k untuk meminimalkan jumlah kelompok interval terhubung
+Medium S4,Med_S4,Memeriksa apakah grid dapat dipotong dua kali secara horizontal atau vertikal menjadi tiga bagian yang masing-masing memuat persegi panjang
+Medium S5,Med_S5,Menjadwalkan ulang paling banyak k rapat untuk memaksimalkan waktu luang terpanjang selama acara
+Medium S6,Med_S6,"Menghitung panjang string setelah t kali transformasi karakter, modulo 10⁹ + 7"
+Medium S7,Med_S7,Menghitung jarak terpendek dari kota 0 ke kota n − 1 setelah setiap penambahan jalan satu arah
+Medium S8,Med_S8,Mencari barisan indeks terkecil secara leksikografis yang membentuk string hampir sama dengan word2
+Medium S9,Med_S9,Mencari jumlah maksimum k subarray yang tidak tumpang tindih dengan panjang minimal m
+Medium S10,Med_S10,Memaksimalkan jumlah mata uang setelah konversi pada dua hari dengan kurs yang berbeda
+Hard S1,Hard_S1,Menentukan permutasi berselang-seling ganjil-genap ke-k dalam urutan leksikografis (K-th Alternating Permutation)
+Hard S2,Hard_S2,Menghitung total langkah maksimum dalam permainan bergiliran menangkap pion dengan kuda catur pada papan 50 × 50
+Hard S3,Hard_S3,Meminimalkan panjang substring identik terpanjang pada string biner dengan paling banyak numOps kali pembalikan bit
+Hard S4,Hard_S4,Menghitung bilangan n digit yang digitnya dapat disusun ulang menjadi palindrom yang habis dibagi k
+Hard S5,Hard_S5,Memaksimalkan jumlah subarray tanpa pasangan konflik setelah menghapus tepat satu pasangan konflik
+Hard S6,Hard_S6,"Menjumlahkan seluruh subsequence yang selisih antarelemen berurutannya tepat 1, modulo 10⁹ + 7"
+Hard S7,Hard_S7,"Menghitung operasi minimum (hapus, sisip, ubah ke huruf berikutnya) agar semua karakter memiliki frekuensi yang sama"
+Hard S8,Hard_S8,Menjawab kueri elemen ke-i dari daftar terurut FPB seluruh pasangan elemen larik
+Hard S9,Hard_S9,Menghitung pasangan indeks yang bilangannya dapat dibuat sama dengan paling banyak dua kali penukaran digit
+Hard S10,Hard_S10,Mencari bilangan n digit terbesar yang merupakan palindrom dan habis dibagi k

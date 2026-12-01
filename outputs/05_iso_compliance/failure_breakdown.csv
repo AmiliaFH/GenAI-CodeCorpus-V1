@@ -1,0 +1,4 @@
+criterion,n_fail,pct_of_all_failures
+CC,105,21.5
+MI,331,67.7
+SAST,53,10.8

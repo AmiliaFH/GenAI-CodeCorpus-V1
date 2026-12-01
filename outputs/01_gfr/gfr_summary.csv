@@ -1,0 +1,7 @@
+corpus,paradigm,n_fail,n_total,gfr_pct
+Algorithmic,Agentic,0,90,0.0
+Algorithmic,Contextual,0,90,0.0
+Algorithmic,Conversational,0,90,0.0
+Practical,Agentic,0,90,0.0
+Practical,Contextual,3,90,3.3333333333333335
+Practical,Conversational,0,90,0.0

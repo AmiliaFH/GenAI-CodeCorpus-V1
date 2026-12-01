@@ -1,0 +1,7 @@
+corpus,comparison,dunn_p_bonferroni,sig,cliffs_d,effect_size
+Algorithmic,Conversational vs Contextual,0.06952756404765673,ns,0.209,Small
+Algorithmic,Conversational vs Agentic,0.2727385739381931,ns,-0.159,Small
+Algorithmic,Contextual vs Agentic,0.00022379224668358605,***,-0.328,Small
+Practical,Conversational vs Contextual,0.07423257212577919,ns,-0.171,Small
+Practical,Conversational vs Agentic,1.4569323695818513e-07,***,-0.494,Large
+Practical,Contextual vs Agentic,0.004657674471864924,**,-0.251,Small

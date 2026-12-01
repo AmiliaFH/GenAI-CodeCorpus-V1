@@ -1,0 +1,7 @@
+corpus,paradigm,n,cc_pct,mi_pct,sast_pct,full_pct
+Algorithmic,Conversational,90,77.78,22.22,100.0,22.22
+Algorithmic,Contextual,90,67.78,13.33,100.0,13.33
+Algorithmic,Agentic,90,77.78,35.56,100.0,32.22
+Practical,Conversational,90,83.33,34.44,81.11,26.67
+Practical,Contextual,87,94.25,52.87,79.31,41.38
+Practical,Agentic,90,82.22,72.22,80.0,60.0

@@ -1,0 +1,56 @@
+#!/usr/bin/env python3.11
+"""
+run_command.py — Execute a shell command and capture its output.
+
+Usage:
+    python run_command.py "<shell command>"
+
+Example:
+    python run_command.py "ls -la /tmp"
+    python run_command.py "echo hello && echo world"
+"""
+
+import subprocess
+import sys
+
+
+def run_command(command: str) -> int:
+    """
+    Execute a shell command and print stdout, stderr, and the return code.
+
+    Args:
+        command: The shell command string to execute.
+
+    Returns:
+        The process return code.
+    """
+    result = subprocess.run(
+        command,
+        shell=True,
+        text=True,
+        capture_output=True,
+    )
+
+    print("--- STDOUT ---")
+    print(result.stdout if result.stdout else "(empty)")
+
+    print("--- STDERR ---")
+    print(result.stderr if result.stderr else "(empty)")
+
+    print(f"--- RETURN CODE: {result.returncode} ---")
+
+    return result.returncode
+
+
+def main() -> None:
+    if len(sys.argv) < 2:
+        print("Usage: python run_command.py \"<shell command>\"", file=sys.stderr)
+        sys.exit(1)
+
+    # Join all args after the script name to support unquoted multi-word commands
+    command = " ".join(sys.argv[1:])
+    sys.exit(run_command(command))
+
+
+if __name__ == "__main__":
+    main()

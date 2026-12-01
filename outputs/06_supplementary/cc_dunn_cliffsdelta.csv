@@ -1,0 +1,7 @@
+corpus,comparison,dunn_p_bonferroni,cliffs_delta,magnitude
+Algorithmic,Conversational vs Contextual,0.12389007737963029,-0.17666666666666667,small
+Algorithmic,Conversational vs Agentic,1.0,0.010987654320987654,negligible
+Algorithmic,Contextual vs Agentic,0.09468824877264331,0.1828395061728395,small
+Practical,Conversational vs Contextual,1.0,0.012515964240102172,negligible
+Practical,Conversational vs Agentic,1.0,-0.05975308641975308,negligible
+Practical,Contextual vs Agentic,1.0,-0.06053639846743295,negligible

@@ -1,0 +1,7 @@
+corpus,paradigm,n,n_with_finding,violation_pct
+Algorithmic,Agentic,90,0,0.0
+Algorithmic,Contextual,90,0,0.0
+Algorithmic,Conversational,90,0,0.0
+Practical,Agentic,90,18,20.0
+Practical,Contextual,87,18,20.689655172413794
+Practical,Conversational,90,17,18.88888888888889

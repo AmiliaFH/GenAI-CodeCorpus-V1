@@ -1,0 +1,3 @@
+corpus,chi2,dof,p,min_expected,ffh_exact_p,note
+Algorithmic,,,,,,not applicable (degenerate table)
+Practical,6.067415730337079,2,0.04813682197232598,1.0,0.10863896132719303,"expected counts < 5: chi-square invalid, use exact test"

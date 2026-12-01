@@ -1,0 +1,19 @@
+corpus,difficulty,comparison,dunn_p_bonferroni,cliffs_delta,magnitude
+Algorithmic,Easy,Conversational vs Contextual,1.0,0.15888888888888889,small
+Algorithmic,Easy,Conversational vs Agentic,0.48542373859272403,-0.2411111111111111,small
+Algorithmic,Easy,Contextual vs Agentic,0.07366516003105975,-0.30444444444444446,small
+Algorithmic,Hard,Conversational vs Contextual,0.0015669253708810796,0.4911111111111111,large
+Algorithmic,Hard,Conversational vs Agentic,0.9835567652664966,0.17555555555555555,small
+Algorithmic,Hard,Contextual vs Agentic,0.038258528022223695,-0.4022222222222222,medium
+Algorithmic,Medium,Conversational vs Contextual,1.0,0.09888888888888889,negligible
+Algorithmic,Medium,Conversational vs Agentic,0.00042083664221566916,-0.6044444444444445,large
+Algorithmic,Medium,Contextual vs Agentic,6.629633049086143e-05,-0.6022222222222222,large
+Practical,Easy,Conversational vs Contextual,0.018278302159551712,-0.3933333333333333,medium
+Practical,Easy,Conversational vs Agentic,0.007114807193666072,-0.47333333333333333,medium
+Practical,Easy,Contextual vs Agentic,1.0,-0.02666666666666667,negligible
+Practical,Hard,Conversational vs Contextual,1.0,-0.05714285714285714,negligible
+Practical,Hard,Conversational vs Agentic,0.001211468682399079,-0.5244444444444445,large
+Practical,Hard,Contextual vs Agentic,0.005023145998243714,-0.4857142857142857,large
+Practical,Medium,Conversational vs Contextual,0.8545492032911769,-0.10574712643678161,negligible
+Practical,Medium,Conversational vs Agentic,0.001143088406082863,-0.5866666666666667,large
+Practical,Medium,Contextual vs Agentic,0.04248220586682044,-0.31494252873563217,small

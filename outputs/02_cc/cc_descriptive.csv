@@ -1,0 +1,7 @@
+corpus,paradigm,mean,std,count
+Algorithmic,Agentic,6.389,4.151,90
+Algorithmic,Contextual,8.222,5.928,90
+Algorithmic,Conversational,6.467,4.311,90
+Practical,Agentic,5.933,3.954,90
+Practical,Contextual,5.253,2.874,87
+Practical,Conversational,5.5,3.682,90
